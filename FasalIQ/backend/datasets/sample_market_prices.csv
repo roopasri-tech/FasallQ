@@ -1,0 +1,11 @@
+crop_name,market_name,district,state,price_date,season,min_price_inr,max_price_inr,modal_price_inr,demand_index
+Wheat,Ludhiana Grain Market,Ludhiana,Punjab,2026-01-15,Rabi,2350,2620,2480,68
+Wheat,Indore Mandi,Indore,Madhya Pradesh,2026-01-15,Rabi,2310,2580,2440,65
+Chickpea (Gram),Indore Mandi,Indore,Madhya Pradesh,2026-01-15,Rabi,5400,6050,5720,76
+Onion,Lasalgaon APMC,Nashik,Maharashtra,2026-01-15,Rabi,1250,1980,1620,58
+Tomato,Yeshwanthpur APMC,Bengaluru,Karnataka,2026-01-15,Rabi,950,1680,1310,49
+Soybean,Indore Mandi,Indore,Madhya Pradesh,2026-01-15,Kharif,4600,5150,4890,64
+Mustard,Jaipur Muhana Mandi,Jaipur,Rajasthan,2026-01-15,Rabi,5450,6020,5750,74
+Groundnut,Rajkot Marketing Yard,Rajkot,Gujarat,2026-01-15,Kharif,6050,6680,6380,71
+Maize,Yeshwanthpur APMC,Bengaluru,Karnataka,2026-01-15,Rabi,2040,2340,2190,67
+Millet (Bajra),Jaipur Muhana Mandi,Jaipur,Rajasthan,2026-01-15,Kharif,2480,2850,2670,79

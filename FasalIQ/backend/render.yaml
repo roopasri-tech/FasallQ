@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: fasaliq-backend
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt && python -m app.ml.train_model
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: SECRET_KEY
+        generateValue: true
+      - key: JWT_ALGORITHM
+        value: HS256
+      - key: ACCESS_TOKEN_EXPIRE_MINUTES
+        value: "1440"
+      - key: DATABASE_URL
+        sync: false # Paste your Neon PostgreSQL connection string in Render dashboard
+      - key: ALLOWED_ORIGINS
+        sync: false # Paste your Vercel frontend URL, e.g. https://fasaliq.vercel.app
+      - key: SEED_ADMIN_EMAIL
+        sync: false
+      - key: SEED_ADMIN_PASSWORD
+        sync: false
+      - key: SEED_FARMER_EMAIL
+        sync: false
+      - key: SEED_FARMER_PASSWORD
+        sync: false

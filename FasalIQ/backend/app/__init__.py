@@ -1,0 +1,1 @@
+"""FasalIQ FastAPI Backend Application."""

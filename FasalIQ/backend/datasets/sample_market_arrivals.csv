@@ -1,0 +1,10 @@
+crop_name,market_name,district,state,arrival_date,season,arrival_tonnes,estimated_demand_tonnes
+Wheat,Ludhiana Grain Market,Ludhiana,Punjab,2026-01-15,Rabi,620,650
+Chickpea (Gram),Indore Mandi,Indore,Madhya Pradesh,2026-01-15,Rabi,310,390
+Onion,Lasalgaon APMC,Nashik,Maharashtra,2026-01-15,Rabi,980,760
+Tomato,Yeshwanthpur APMC,Bengaluru,Karnataka,2026-01-15,Rabi,840,620
+Soybean,Indore Mandi,Indore,Madhya Pradesh,2026-01-15,Kharif,470,480
+Mustard,Jaipur Muhana Mandi,Jaipur,Rajasthan,2026-01-15,Rabi,350,420
+Groundnut,Rajkot Marketing Yard,Rajkot,Gujarat,2026-01-15,Kharif,290,340
+Maize,Yeshwanthpur APMC,Bengaluru,Karnataka,2026-01-15,Rabi,410,430
+Millet (Bajra),Jaipur Muhana Mandi,Jaipur,Rajasthan,2026-01-15,Kharif,220,295
